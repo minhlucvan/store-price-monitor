@@ -11,6 +11,9 @@ An [Apify](https://apify.com) actor that reads the public catalog of **any Shopi
 
 ![Sample change feed](assets/out/output-preview.png)
 
+## Use it as an MCP server
+The same engine ships as an MCP server for Claude, Cursor and other MCP clients: `npx -y @minhlucvan/store-price-mcp`. Tools: `get_store_products`, `get_price_changes`, `detect_store_platform`. Setup: [mcp/README.md](mcp/README.md).
+
 ## How it works
 - **Sources:** Shopify `/products.json` (+ `/meta.json` for currency) and the WooCommerce Store API `/wp-json/wc/store/v1/products`. Plain HTTPS JSON, no login, no browser, no proxies. The platform is auto-detected per store; stores that block automated access are reported, never forced.
 - **Normalization:** one schema for both platforms; Woo prices converted from minor units; sale price detected from compare-at / regular price.

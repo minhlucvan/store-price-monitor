@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.minhlucvan/store-price-monitor",
+  "title": "Store Price Monitor: Shopify & WooCommerce prices and stock",
+  "description": "Products, prices and stock from any Shopify or WooCommerce store, plus a price-drop and stock feed.",
+  "repository": {
+    "url": "https://github.com/minhlucvan/store-price-monitor",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "websiteUrl": "https://github.com/minhlucvan/store-price-monitor/tree/main/mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@minhlucvan/store-price-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

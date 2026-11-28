@@ -1,0 +1,19 @@
+{
+  "name": "@minhlucvan/store-price-mcp",
+  "version": "0.1.0",
+  "description": "MCP server: products, prices and stock from any Shopify or WooCommerce store, plus a price-drop and back-in-stock change feed. No API key needed.",
+  "type": "module",
+  "bin": { "store-price-mcp": "server.js" },
+  "main": "server.js",
+  "files": ["server.js", "lib", "README.md"],
+  "mcpName": "io.github.minhlucvan/store-price-monitor",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "shopify", "woocommerce", "ecommerce", "price-tracker", "price-monitoring", "stock"],
+  "repository": { "type": "git", "url": "git+https://github.com/minhlucvan/store-price-monitor.git", "directory": "mcp" },
+  "homepage": "https://github.com/minhlucvan/store-price-monitor/tree/main/mcp",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
