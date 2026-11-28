@@ -1,0 +1,156 @@
+{
+  "title": "Shopify & WooCommerce Price Monitor: Products, Prices, Stock",
+  "description": "Scrape products, prices and stock from any Shopify or WooCommerce store, then get a change feed: price drops, price increases, back in stock, out of stock, new and removed products. Public catalog endpoints only, no login, no browser.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "stores": {
+      "title": "Stores",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Store URLs or domains, Shopify or WooCommerce (auto-detected). Add /collections/<handle> to limit a Shopify store to one collection.",
+      "prefill": [
+        "https://www.allbirds.com",
+        "https://scrubdaddy.com"
+      ]
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "editor": "select",
+      "default": "all",
+      "enum": [
+        "all",
+        "changes"
+      ],
+      "enumTitles": [
+        "All matching products",
+        "Only changes since last run (price drops, stock changes, new, removed)"
+      ],
+      "description": "Use 'changes' on a schedule to get a price and stock change feed. The first run returns everything as new. State is kept per 'State key'."
+    },
+    "changeTypes": {
+      "title": "Changes to report (changes mode)",
+      "type": "array",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "new",
+          "price_drop",
+          "price_increase",
+          "back_in_stock",
+          "out_of_stock",
+          "updated",
+          "removed"
+        ],
+        "enumTitles": [
+          "New products",
+          "Price drops",
+          "Price increases",
+          "Back in stock",
+          "Out of stock",
+          "Other updates (sale price, title)",
+          "Removed products"
+        ]
+      },
+      "description": "Empty = all change types."
+    },
+    "keywords": {
+      "title": "Title keywords",
+      "type": "array",
+      "editor": "stringList",
+      "sectionCaption": "Filters",
+      "description": "Keep products whose title (or a tag) contains any of these."
+    },
+    "excludeKeywords": {
+      "title": "Exclude title keywords",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "vendors": {
+      "title": "Vendors / brands",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "categories": {
+      "title": "Categories / product types / tags",
+      "type": "array",
+      "editor": "stringList"
+    },
+    "minPrice": {
+      "title": "Min price",
+      "type": "integer",
+      "minimum": 0
+    },
+    "maxPrice": {
+      "title": "Max price",
+      "type": "integer",
+      "minimum": 0
+    },
+    "onlyInStock": {
+      "title": "Only in stock",
+      "type": "boolean",
+      "default": false
+    },
+    "onlyOnSale": {
+      "title": "Only on sale",
+      "type": "boolean",
+      "default": false,
+      "description": "Price below the compare-at / regular price."
+    },
+    "level": {
+      "title": "Row per",
+      "type": "string",
+      "editor": "select",
+      "default": "variant",
+      "enum": [
+        "variant",
+        "product"
+      ],
+      "enumTitles": [
+        "Variant (size/colour, Shopify)",
+        "Product (price range)"
+      ],
+      "sectionCaption": "Output",
+      "description": "WooCommerce always returns one row per product with a price range for variable products."
+    },
+    "includeDescription": {
+      "title": "Include product description (text)",
+      "type": "boolean",
+      "default": false
+    },
+    "maxProductsPerStore": {
+      "title": "Max products per store",
+      "type": "integer",
+      "default": 5000,
+      "minimum": 1,
+      "maximum": 50000
+    },
+    "stateKey": {
+      "title": "State key",
+      "type": "string",
+      "default": "default",
+      "description": "Name of the saved state used by 'changes' mode. Use different keys for different monitors."
+    },
+    "platform": {
+      "title": "Platform",
+      "type": "string",
+      "editor": "select",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "shopify",
+        "woocommerce"
+      ],
+      "enumTitles": [
+        "Auto-detect",
+        "Shopify",
+        "WooCommerce"
+      ]
+    }
+  },
+  "required": [
+    "stores"
+  ]
+}

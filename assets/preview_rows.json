@@ -1,0 +1,112 @@
+[
+ {
+  "changeType": "price_drop",
+  "platform": "shopify",
+  "store": "allbirds.com",
+  "title": "Women's Tree Runner - Wheat (Dark Beige Sole)",
+  "price": 60,
+  "previousPrice": 69.0,
+  "priceChangePct": -13.04,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "back_in_stock",
+  "platform": "shopify",
+  "store": "colourpop.com",
+  "title": "Bright Nights",
+  "price": 74,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "price_drop",
+  "platform": "woocommerce",
+  "store": "scrubdaddy.com",
+  "title": "Scrub Daddy Holiday Winter Cleaning Bundle (12-Piece Set)",
+  "price": 12.99,
+  "previousPrice": 15.59,
+  "priceChangePct": -16.68,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "new",
+  "platform": "woocommerce",
+  "store": "bloomscape.com",
+  "title": "String of Bananas",
+  "price": 49,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": false
+ },
+ {
+  "changeType": "price_drop",
+  "platform": "shopify",
+  "store": "taylorstitch.com",
+  "title": "The Utility Shirt in Rinsed Indigo Sashiko",
+  "price": 155,
+  "previousPrice": 170.5,
+  "priceChangePct": -9.09,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "out_of_stock",
+  "platform": "shopify",
+  "store": "allbirds.com",
+  "title": "Men's Canvas Cruiser - Soft Eucalyptus (Natural White Sole)",
+  "price": 45,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": false
+ },
+ {
+  "changeType": "new",
+  "platform": "shopify",
+  "store": "colourpop.com",
+  "title": "Berry Blended",
+  "price": 74,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "price_increase",
+  "platform": "woocommerce",
+  "store": "bloomscape.com",
+  "title": "Spring Plant Care Bundle",
+  "price": 80,
+  "previousPrice": 72.0,
+  "priceChangePct": 11.11,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "back_in_stock",
+  "platform": "woocommerce",
+  "store": "scrubdaddy.com",
+  "title": "Scrub Mommy Power Flower Dual-Sided Sponges (6-Pack)",
+  "price": 10.99,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": true
+ },
+ {
+  "changeType": "new",
+  "platform": "shopify",
+  "store": "taylorstitch.com",
+  "title": "The Cutter Overshirt in Beachwood Check",
+  "price": 178,
+  "previousPrice": null,
+  "priceChangePct": null,
+  "currency": "USD",
+  "available": true
+ }
+]

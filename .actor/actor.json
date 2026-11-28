@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "name": "store-price-monitor",
+  "title": "Shopify & WooCommerce Price Monitor: Products, Prices, Stock",
+  "description": "Scrape products, prices and stock from any Shopify or WooCommerce store, then get a change feed: price drops, price increases, back in stock, out of stock, new and removed products. Public catalog endpoints only, no login, no browser.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "..",
+  "input": "./input_schema.json",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 3600
+  },
+  "minMemoryMbytes": 256
+}

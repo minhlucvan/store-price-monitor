@@ -1,0 +1,16 @@
+{
+  "name": "store-price-monitor",
+  "version": "0.1.0",
+  "description": "Products, prices and stock from any Shopify or WooCommerce store, with a price-drop and back-in-stock change feed.",
+  "type": "module",
+  "main": "src/main.js",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "license": "Apache-2.0"
+}

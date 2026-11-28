@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Products",
+      "transformation": {
+        "fields": [
+          "changeType",
+          "store",
+          "title",
+          "variantTitle",
+          "price",
+          "compareAtPrice",
+          "currency",
+          "available",
+          "previousPrice",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "changeType": {
+            "label": "Change"
+          },
+          "store": {
+            "label": "Store"
+          },
+          "title": {
+            "label": "Product"
+          },
+          "variantTitle": {
+            "label": "Variant"
+          },
+          "price": {
+            "label": "Price",
+            "format": "number"
+          },
+          "compareAtPrice": {
+            "label": "Was",
+            "format": "number"
+          },
+          "currency": {
+            "label": "Cur."
+          },
+          "available": {
+            "label": "In stock",
+            "format": "boolean"
+          },
+          "previousPrice": {
+            "label": "Prev. price",
+            "format": "number"
+          },
+          "url": {
+            "label": "URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

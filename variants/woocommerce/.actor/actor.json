@@ -1,0 +1,23 @@
+{
+  "actorSpecification": 1,
+  "name": "woocommerce-scraper",
+  "title": "WooCommerce Scraper: Products, Prices & Stock Monitor",
+  "description": "Scrape products from any WooCommerce store through the public Store API: price, regular and sale price, currency, stock status, categories, brands, ratings and images. Schedule it to get price drops and stock changes as a feed. No login, no API keys.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "..",
+  "input": "./input_schema.json",
+  "readme": "./README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 3600
+  },
+  "minMemoryMbytes": 256,
+  "environmentVariables": {
+    "PLATFORM_DEFAULT": "woocommerce"
+  }
+}
